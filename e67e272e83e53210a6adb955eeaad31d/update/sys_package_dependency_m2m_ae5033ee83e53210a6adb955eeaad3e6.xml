@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Task table schema" source="com.glide.task">3291d46b9820221055904c91e2b6544e</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-04 18:30:14</sys_created_on>
+        <sys_id>ae5033ee83e53210a6adb955eeaad3e6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="Visitor Access" source="x_1387853_visito_0">e67e272e83e53210a6adb955eeaad31d</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-04 18:30:14</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

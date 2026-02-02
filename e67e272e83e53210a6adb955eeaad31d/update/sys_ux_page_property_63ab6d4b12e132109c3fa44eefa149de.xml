@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="INSERT_OR_UPDATE">
+        <choices/>
+        <description>Contains references to global search configurations to be consumed by search components</description>
+        <name>global_search_configurations</name>
+        <page display_value="Visitors Access Workspace">27ab6d4b40e1321034ac6ee2df6291ee</page>
+        <required_translations>[]</required_translations>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-05 22:07:35</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>63ab6d4b12e132109c3fa44eefa149de</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>global_search_configurations</sys_name>
+        <sys_package display_value="Visitor Access" source="x_1387853_visito_0">e67e272e83e53210a6adb955eeaad31d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Visitor Access">e67e272e83e53210a6adb955eeaad31d</sys_scope>
+        <sys_update_name>sys_ux_page_property_63ab6d4b12e132109c3fa44eefa149de</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-05 22:07:35</sys_updated_on>
+        <type>json</type>
+        <unique_name>x_1387853_visito_0.27ab6d4b40e1321034ac6ee2df6291ee.root.global_search_configurations</unique_name>
+        <value>{&#13;
+    "globalSearchViewConfigId": "97a574ea53c0130084acddeeff7b12a6",&#13;
+"globalSearchRoute": "search"&#13;
+}</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="delete_multiple" query="documentkey=63ab6d4b12e132109c3fa44eefa149de"/>
+</record_update>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_notification_category">
+    <sys_notification_category action="INSERT_OR_UPDATE">
+        <name>Visitors_Access</name>
+        <short_description/>
+        <sys_class_name>sys_notification_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-05 23:00:22</sys_created_on>
+        <sys_id>7db7fd0f83253210a6adb955eeaad318</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Visitors_Access</sys_name>
+        <sys_package display_value="Visitor Access" source="x_1387853_visito_0">e67e272e83e53210a6adb955eeaad31d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Visitor Access">e67e272e83e53210a6adb955eeaad31d</sys_scope>
+        <sys_update_name>sys_notification_category_7db7fd0f83253210a6adb955eeaad318</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-05 23:00:22</sys_updated_on>
+    </sys_notification_category>
+    <sys_translated_text action="delete_multiple" query="documentkey=7db7fd0f83253210a6adb955eeaad318"/>
+</record_update>

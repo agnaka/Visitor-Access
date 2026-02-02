@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="" section_id="62bba18b83e13210a6adb955eeaad34f" sys_domain="global" table="x_1387853_visito_0_visitors" version="3" view="workspace-visitors-access-workspace-0">
+        <sys_ui_section action="DELETE">
+            <caption/>
+            <header>false</header>
+            <name>x_1387853_visito_0_visitors</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-12-05 22:07:46</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>62bba18b83e13210a6adb955eeaad34f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1387853_visito_0_visitors</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Visitor Access" source="x_1387853_visito_0">e67e272e83e53210a6adb955eeaad31d</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Visitor Access">e67e272e83e53210a6adb955eeaad31d</sys_scope>
+            <sys_update_name>sys_ui_section_62bba18b83e13210a6adb955eeaad34f</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-12-05 22:07:46</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Workspace Visitors Access Workspace 0" name="workspace-visitors-access-workspace-0">efab6d4bd6e132101db55e65f00f0ee5</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Visitor Access">e67e272e83e53210a6adb955eeaad31d</application>
+        <file_path/>
+        <instance_id>b5c4b5ccff896254c80bf8e4fc4fd9b7</instance_id>
+        <instance_name>dev330130</instance_name>
+        <name>sys_ui_section_62bba18b83e13210a6adb955eeaad34f</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="62bba18b83e13210a6adb955eeaad34f" sys_domain="global" table="x_1387853_visito_0_visitors" version="3" view="workspace-visitors-access-workspace-0"><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>x_1387853_visito_0_visitors</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-12-05 22:07:46</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>62bba18b83e13210a6adb955eeaad34f</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1387853_visito_0_visitors</sys_name><sys_overrides/><sys_package display_value="Visitor Access" source="x_1387853_visito_0">e67e272e83e53210a6adb955eeaad31d</sys_package><sys_policy/><sys_scope display_value="Visitor Access">e67e272e83e53210a6adb955eeaad31d</sys_scope><sys_update_name>sys_ui_section_62bba18b83e13210a6adb955eeaad34f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-12-05 22:07:46</sys_updated_on><sys_user/><title>true</title><view display_value="Workspace Visitors Access Workspace 0" name="workspace-visitors-access-workspace-0">efab6d4bd6e132101db55e65f00f0ee5</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>1655458283</payload_hash>
+        <record_name>Visitors</record_name>
+        <reverted_from/>
+        <source>227e272e83e53210a6adb955eeaad322</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-05 22:07:46</sys_created_on>
+        <sys_id>e2bbe18b83e13210a6adb955eeaad353</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19af08e92940000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-05 22:07:46</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>eabbe18b5fe13210a8c64a226c07ea52</update_guid>
+        <update_guid_history>eabbe18b5fe13210a8c64a226c07ea52:1655458283</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-05 22:09:02</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>03addcf5973c4d48800ede73314b1a40</sys_id>
+        <sys_metadata>62bba18b83e13210a6adb955eeaad34f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1387853_visito_0_visitors</sys_name>
+        <sys_package display_value="Visitor Access" source="x_1387853_visito_0">e67e272e83e53210a6adb955eeaad31d</sys_package>
+        <sys_parent display_value="Visitors">33fe236e83e53210a6adb955eeaad321</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Visitor Access">e67e272e83e53210a6adb955eeaad31d</sys_scope>
+        <sys_scope_delete display_value="">8bfebabd769f4e9c8d9c2542e35e3844</sys_scope_delete>
+        <sys_update_name>sys_ui_section_62bba18b83e13210a6adb955eeaad34f</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_62bba18b83e13210a6adb955eeaad34f">e2bbe18b83e13210a6adb955eeaad353</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-05 22:09:02</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

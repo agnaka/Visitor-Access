@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">15ac210f83e13210a6adb955eeaad3a4</canvas>
+        <component display_value="Heading">1f6e0643eca7a637e36bd7833549ec9e</component>
+        <component_props>{"variant":"header-primary","label":"Happening Now","wontWrap":false,"hasNoMargin":false,"level":"1","filterConfigurations":[],"noDebounce":"","contextMenuActions":[]}</component_props>
+        <h>3</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-05 22:11:46</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>91ac210f83e13210a6adb955eeaad3af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Visitor Access" source="x_1387853_visito_0">e67e272e83e53210a6adb955eeaad31d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Visitor Access">e67e272e83e53210a6adb955eeaad31d</sys_scope>
+        <sys_update_name>par_dashboard_widget_91ac210f83e13210a6adb955eeaad3af</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-05 22:11:46</sys_updated_on>
+        <visualization/>
+        <w>47</w>
+        <widget_props/>
+        <x>0</x>
+        <y>0</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Visitor Access">e67e272e83e53210a6adb955eeaad31d</application>
+        <file_path/>
+        <instance_id>b5c4b5ccff896254c80bf8e4fc4fd9b7</instance_id>
+        <instance_name>dev330130</instance_name>
+        <name>par_dashboard_widget_91ac210f83e13210a6adb955eeaad3af</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">15ac210f83e13210a6adb955eeaad3a4</canvas><component display_value="Heading">1f6e0643eca7a637e36bd7833549ec9e</component><component_props>{"variant":"header-primary","label":"Happening Now","wontWrap":false,"hasNoMargin":false,"level":"1","filterConfigurations":[],"noDebounce":"","contextMenuActions":[]}</component_props><h>3</h><name/><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-12-05 22:11:46</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>91ac210f83e13210a6adb955eeaad3af</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Visitor Access" source="x_1387853_visito_0">e67e272e83e53210a6adb955eeaad31d</sys_package><sys_policy/><sys_scope display_value="Visitor Access">e67e272e83e53210a6adb955eeaad31d</sys_scope><sys_update_name>par_dashboard_widget_91ac210f83e13210a6adb955eeaad3af</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-12-05 22:11:46</sys_updated_on><visualization/><w>47</w><widget_props/><x>0</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>1489626658</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>227e272e83e53210a6adb955eeaad322</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-05 22:11:46</sys_created_on>
+        <sys_id>11ac210f83e13210a6adb955eeaad3b1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19af0923bff0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-05 22:11:46</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>95ac210f3ce13210a20ad72e97d7cdb0</update_guid>
+        <update_guid_history>95ac210f3ce13210a20ad72e97d7cdb0:1489626658</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">55ac610f83e13210a6adb955eeaad317</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-05 22:11:47</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>503566d4fb4b40a09a7de3f12d878e40</sys_id>
+        <sys_metadata>91ac210f83e13210a6adb955eeaad3af</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Visitor Access" source="x_1387853_visito_0">e67e272e83e53210a6adb955eeaad31d</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Visitor Access">e67e272e83e53210a6adb955eeaad31d</sys_scope>
+        <sys_scope_delete display_value="">8bfebabd769f4e9c8d9c2542e35e3844</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_91ac210f83e13210a6adb955eeaad3af</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_91ac210f83e13210a6adb955eeaad3af">11ac210f83e13210a6adb955eeaad3b1</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-05 22:11:47</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

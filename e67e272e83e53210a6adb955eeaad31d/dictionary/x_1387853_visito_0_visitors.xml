@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="33fe236e83e53210a6adb955eeaad321" label="Visitors" max_length="40" name="x_1387853_visito_0_visitors" text_index="true" type="collection">
+        <element choice="3" default="pre-registered" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pre-registered" sequence="100" value="pre-registered"/>
+                <element inactive_on_update="false" label="Registered" sequence="200" value="registered"/>
+            </choice>
+        </element>
+        <element label="Company" max_length="250" name="company" type="string"/>
+        <element label="Name" max_length="250" name="name" type="string"/>
+        <element label="Phone" max_length="40" name="phone" type="string"/>
+        <element label="Email" max_length="32" name="email" reference_qual="email=^EQ" reference_qual_condition="email=^EQ" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Banned" max_length="40" name="banned" type="boolean"/>
+        <element label="CPF/RG" max_length="40" name="cpf_rg" type="string"/>
+        <index name="index">
+            <element name="email"/>
+        </index>
+    </element>
+</database>

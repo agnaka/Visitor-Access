@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="525033ee83e53210a6adb955eeaad357" extends="task" label="Appointments" max_length="40" name="x_1387853_visito_0_appointments" text_index="true" type="collection">
+        <element label="Check-out" max_length="40" name="check_out" type="glide_date_time"/>
+        <element label="Visitor" max_length="32" name="visitor" reference="x_1387853_visito_0_visitors" type="reference"/>
+        <element label="Scheduled End" max_length="40" name="scheduled_end" type="glide_date_time"/>
+        <element choice="1" label="Reason for Visit" max_length="40" name="reason_for_visit" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Maintenance" sequence="300" value="maintenance"/>
+                <element inactive_on_update="false" label="Interview" sequence="100" value="interview"/>
+                <element inactive_on_update="false" label="Sales" sequence="200" value="sales"/>
+                <element inactive_on_update="false" label="Meeting" sequence="400" value="meeting"/>
+                <element inactive_on_update="false" label="Delivery" sequence="500" value="delivery"/>
+            </choice>
+        </element>
+        <element label="Host" max_length="32" name="host" reference="sys_user" type="reference"/>
+        <element label="Scheduled Start" max_length="40" name="scheduled_start" type="glide_date_time"/>
+        <element label="Visit Duration" max_length="100" name="visit_duration" type="integer"/>
+        <element label="Check-in" max_length="40" name="check_in" type="glide_date_time"/>
+        <element label="Alert Sent" max_length="40" name="alert_sent" type="boolean"/>
+        <element label="Meeting Room" max_length="32" name="meeting_room" reference="x_1387853_visito_0_meeting_rooms" type="reference"/>
+        <element label="E-mail" max_length="250" name="e_mail" type="string"/>
+    </element>
+</database>
